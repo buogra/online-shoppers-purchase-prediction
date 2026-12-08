@@ -60,18 +60,6 @@ A model that always predicts "no purchase" already reaches 0.845 accuracy, which
 - One year of data from a single shop and one random split; no time-based validation.
 - Feature importances are gain-based and aggregated over one-hot columns; they are descriptive, not causal.
 
-## Repository structure
-
-```
-.
-├── online_shoppers_purchase_prediction.ipynb   # full analysis
-├── data/online_shoppers_intention.csv          # UCI dataset (CC BY 4.0)
-├── figures/                                    # figures produced by the notebook
-├── results/test_results.csv                    # test-set metrics (created by the notebook)
-├── requirements.txt
-└── README.md
-```
-
 ## How to run
 
 1. Click the Colab badge above, or clone the repository and run `pip install -r requirements.txt`.
