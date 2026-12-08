@@ -89,6 +89,3 @@ A model that always predicts "no purchase" already reaches 0.845 accuracy, which
 - Sakar, C. O., & Kastro, Y. (2018). Online shoppers purchasing intention dataset [Data set]. UCI Machine Learning Repository. https://doi.org/10.24432/C5F88Q
 - Sakar, C. O., Polat, S. O., Katircioglu, M., & Kastro, Y. (2019). Real-time prediction of online shoppers' purchasing intention using multilayer perceptron and LSTM recurrent neural networks. *Neural Computing and Applications, 31*(10), 6893-6908. https://doi.org/10.1007/s00521-018-3523-0
 
-## Türkçe özet
-
-Bu proje, çevrimiçi alışveriş oturumlarında satın alma niyetini tahmin etmek için **SVM, Random Forest ve XGBoost** algoritmalarını karşılaştıran bir çalışmadır (Makine Öğrenmesi dersi projesi). Veri %84,5 oranında dengesiz olduğu için algoritmalar doğrulukla değil, satın alma sınıfının kesinlik, duyarlılık, F1 ve ortalama kesinlik (AP) değerleriyle karşılaştırılmıştır. Test kümesinde XGBoost en yüksek F1 (0,66) ve AP (0,733) değerlerine ulaşmış, Random Forest yakın sonuç vermiş, SVM daha düşük kalmıştır. XGBoost ile Random Forest arasındaki F1 farkı çapraz doğrulama gürültüsü içindedir. Modeller büyük ölçüde `PageValues` ve `Month` değişkenlerine dayanır; `PageValues` çıkarıldığında XGBoost'un doğrulama AP değeri 0,74'ten 0,35'e düşmüştür.
