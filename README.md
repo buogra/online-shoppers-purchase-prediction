@@ -2,7 +2,7 @@
 
 A comparative study of three classification algorithms - **SVM, Random Forest and XGBoost** - for predicting whether an online-shopping session ends with a purchase. The dataset is strongly imbalanced (only 15.5 % of sessions end in a purchase), so the comparison focuses on precision, recall, F1 and average precision of the purchase class rather than accuracy.
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/YOUR-USERNAME/online-shoppers-purchase-prediction/blob/main/online_shoppers_purchase_prediction.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/buogra/online-shoppers-purchase-prediction/blob/main/online_shoppers_purchase_prediction.ipynb)
 
 ## Goal
 
